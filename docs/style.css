@@ -22,4 +22,4 @@ mark { background:var(--hl); color:var(--onhl); padding:0 3px; }
 .rows b { display:block; font-family:"Zilla Slab",Rockwell,Georgia,serif; font-weight:600; font-size:19px; }
 .faq h3 { margin:22px 0 4px; }
 footer { margin-top:56px; padding-top:18px; border-top:1px solid var(--rule); color:var(--faint); font-size:14px; }
-footer a { margin-right:14px; color:var(--sub); }
+footer a { display:inline-block; margin-right:14px; color:var(--sub); }

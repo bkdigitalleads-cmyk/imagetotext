@@ -49,11 +49,102 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "Does Image to Text work offline?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The text is read on your iPhone, so scanning, cleaning up and exporting all work in airplane mode. No account is needed." } },
-    { "@type": "Question", "name": "Does it read handwriting?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. It reads printed text and handwriting: notes, letters, whiteboards and forms. Clear, joined-up or neat print handwriting reads best. Words it was unsure of get a faint underline, and you can tap any word to see where it was on the page." } },
-    { "@type": "Question", "name": "Is my photo uploaded anywhere?", "acceptedAnswer": { "@type": "Answer", "text": "No. Photos and text stay on your iPhone. The app has no account, no analytics and no ads, and it does not send your images or text to any server." } },
-    { "@type": "Question", "name": "What does Image to Text Pro cost?", "acceptedAnswer": { "@type": "Answer", "text": "The app is free for 3 scans a day, with copy and share. Image to Text Pro adds unlimited scans, Clean up, export to .txt, PDF and Markdown, and documents with any number of pages. It is $4.99 a week with 3 days free for new subscribers, or $29.99 a year. Prices are in US dollars and can differ by country." } },
-    { "@type": "Question", "name": "How do I export to PDF?", "acceptedAnswer": { "@type": "Answer", "text": "Open a scan, tap Export and choose PDF. The app lays the text out as a clean page, one source page after another, and opens the share sheet so you can save it to Files, mail it or print it. Export needs Pro; free users can preview the PDF first." } }
+    {
+      "@type": "Question",
+      "name": "What does Image to Text do?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It turns a photo of a page, a whiteboard, a receipt or a handwritten note into text on your iPhone. Scan with the camera, pick photos from your library, or open images and PDFs from Files. Crop and rotate if you like, and the text appears. Then copy it, share it, edit it, clean up the line breaks, or export it as a .txt, PDF or Markdown file."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who is it for?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Anyone who needs the words from a page without typing them out: handwritten notes and letters, class notes and handouts, a whiteboard after a meeting, a receipt, a page from a book, or a PDF that is only a picture of text."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it read handwriting?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. It reads printed text and handwriting: notes, letters, whiteboards and forms. Clear, joined-up or neat print handwriting reads best. Words it was unsure of get a faint underline, and you can tap any word to see where it was on the page."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which languages does it read?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "English, and the other languages your iPhone can read, such as French, German, Italian, Spanish and Portuguese. Tick the ones you scan in under Settings, Reading languages. English is always on."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "3 scans a day, where one scan is one page read and a page with no text found does not count. Copy all and share are free, and a free document holds up to 2 pages. The count starts again each day. Clean up, export files and documents with more than 2 pages are part of Pro. Free users can preview an exported PDF, marked SAMPLE."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does Image to Text Pro cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "$4.99 a week with a 3-day free trial for new subscribers, or $29.99 a year with no trial. There is no one-time purchase. Prices are in US dollars and can differ by country; the App Store shows your price before you pay. Pro adds unlimited scans, Clean up, export to .txt, PDF and Markdown, and documents with any number of pages. If you start the trial and allow notifications, the app reminds you the day before it ends."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need an account?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. There is no sign-up and no sign-in. Pro is tied to your Apple Account, and Settings, Restore purchases turns it back on after you reinstall or move to a new iPhone."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Image to Text work offline?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The text is read on your iPhone, so scanning, Clean up and export all work in airplane mode. Only buying or restoring Pro needs a connection."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where are my scans kept?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "On your iPhone, in the app's own storage. Every scan stays in the list on the Home screen until you delete it. In Settings you can turn off Keep the original photos, so only small thumbnails of new scans are kept, or delete every scan at once."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is my photo uploaded anywhere?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Photos and text stay on your iPhone. The app has no account, no analytics and no ads, and it does not send your images or text to any server."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which devices does it work on?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "iPhone. The app is made for iPhone and has no iPad layout. There is no Android version."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I export to PDF?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Open a scan, tap Export and choose PDF. The app lays the text out as a clean page, one source page after another, and opens the share sheet so you can save it to Files, mail it or print it. Export needs Pro; free users can preview the PDF first."
+      }
+    }
   ]
 }
 </script>
@@ -79,24 +170,50 @@
 <h2>Private by design</h2>
 <p>Recognition runs on the iPhone itself. There is no account, nothing is uploaded, and the app works in airplane mode. Your scans are kept in a list on the phone until you delete them.</p>
 
-<h2>Questions</h2>
+<h2>Uses</h2>
+<p><a href="handwriting-to-text.html">Handwriting to text</a>: notes, letters and whiteboards written by hand.</p>
+<p><a href="pdf-to-text.html">PDF to text</a>: PDFs from Files, including scanned PDFs that are only pictures of pages.</p>
+<p><a href="photo-to-text.html">Text from photos and screenshots</a>: pictures already in your photo library.</p>
+
+<h2>Questions and answers</h2>
 <div class="faq">
-<h3>Does Image to Text work offline?</h3>
-<p>Yes. The text is read on your iPhone, so scanning, cleaning up and exporting all work in airplane mode. No account is needed.</p>
+<h3>What does Image to Text do?</h3>
+<p>It turns a photo of a page, a whiteboard, a receipt or a handwritten note into text on your iPhone. Scan with the camera, pick photos from your library, or open images and PDFs from Files. Crop and rotate if you like, and the text appears. Then copy it, share it, edit it, clean up the line breaks, or export it as a .txt, PDF or Markdown file.</p>
+
+<h3>Who is it for?</h3>
+<p>Anyone who needs the words from a page without typing them out: handwritten notes and letters, class notes and handouts, a whiteboard after a meeting, a receipt, a page from a book, or a PDF that is only a picture of text.</p>
 
 <h3>Does it read handwriting?</h3>
 <p>Yes. It reads printed text and handwriting: notes, letters, whiteboards and forms. Clear, joined-up or neat print handwriting reads best. Words it was unsure of get a faint underline, and you can tap any word to see where it was on the page.</p>
 
-<h3>Is my photo uploaded anywhere?</h3>
-<p>No. Photos and text stay on your iPhone. The app has no account, no analytics and no ads, and it does not send your images or text to any server. The <a href="privacy.html">privacy policy</a> has the details.</p>
+<h3>Which languages does it read?</h3>
+<p>English, and the other languages your iPhone can read, such as French, German, Italian, Spanish and Portuguese. Tick the ones you scan in under Settings, Reading languages. English is always on.</p>
+
+<h3>What is free?</h3>
+<p>3 scans a day, where one scan is one page read and a page with no text found does not count. Copy all and share are free, and a free document holds up to 2 pages. The count starts again each day. Clean up, export files and documents with more than 2 pages are part of Pro. Free users can preview an exported PDF, marked SAMPLE.</p>
 
 <h3>What does Image to Text Pro cost?</h3>
-<p>The app is free for 3 scans a day, with copy and share. Image to Text Pro adds unlimited scans, Clean up, export to .txt, PDF and Markdown, and documents with any number of pages. It is $4.99 a week with 3 days free for new subscribers, or $29.99 a year. Prices are in US dollars and can differ by country.</p>
+<p>$4.99 a week with a 3-day free trial for new subscribers, or $29.99 a year with no trial. There is no one-time purchase. Prices are in US dollars and can differ by country; the App Store shows your price before you pay. Pro adds unlimited scans, Clean up, export to .txt, PDF and Markdown, and documents with any number of pages. If you start the trial and allow notifications, the app reminds you the day before it ends.</p>
+
+<h3>Do I need an account?</h3>
+<p>No. There is no sign-up and no sign-in. Pro is tied to your Apple Account, and Settings, Restore purchases turns it back on after you reinstall or move to a new iPhone.</p>
+
+<h3>Does Image to Text work offline?</h3>
+<p>Yes. The text is read on your iPhone, so scanning, Clean up and export all work in airplane mode. Only buying or restoring Pro needs a connection.</p>
+
+<h3>Where are my scans kept?</h3>
+<p>On your iPhone, in the app's own storage. Every scan stays in the list on the Home screen until you delete it. In Settings you can turn off Keep the original photos, so only small thumbnails of new scans are kept, or delete every scan at once.</p>
+
+<h3>Is my photo uploaded anywhere?</h3>
+<p>No. Photos and text stay on your iPhone. The app has no account, no analytics and no ads, and it does not send your images or text to any server.</p>
+
+<h3>Which devices does it work on?</h3>
+<p>iPhone. The app is made for iPhone and has no iPad layout. There is no Android version.</p>
 
 <h3>How do I export to PDF?</h3>
 <p>Open a scan, tap Export and choose PDF. The app lays the text out as a clean page, one source page after another, and opens the share sheet so you can save it to Files, mail it or print it. Export needs Pro; free users can preview the PDF first.</p>
 </div>
-<footer><a href="./">Image to Text</a><a href="https://apps.apple.com/app/id6825592626">App Store</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><br>Made in NYC by Brian Kershner.</footer>
+<footer><a href="./">Image to Text</a><a href="https://apps.apple.com/app/id6825592626">App Store</a><a href="handwriting-to-text.html">Handwriting</a><a href="pdf-to-text.html">PDF</a><a href="photo-to-text.html">Photos</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><br>Made in NYC by Brian Kershner.</footer>
 </div>
 </body>
 </html>
