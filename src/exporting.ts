@@ -28,12 +28,14 @@ export async function shareText(text: string): Promise<void> {
 
 // Paper and ink, the same in light and dark: it is a printed page.
 const CSS = `
-  @page { margin: 56px 60px; }
   body { font-family: Georgia, 'Times New Roman', serif; color: #1d1b17; font-size: 13.5px; line-height: 1.6; margin: 0; }
   .meta { font-family: -apple-system, Helvetica, Arial, sans-serif; color: #8a8375; font-size: 10px; letter-spacing: 0.3px; margin-bottom: 22px; }
   p { margin: 0 0 11px; white-space: pre-wrap; }
   hr { border: none; border-top: 1px solid #dcd4c3; margin: 24px 0; }
 `;
+
+/** The page margins in points, in the preview's proportions. The iPhone ignores margins set in the CSS. */
+const PDF_MARGINS = { top: 51, right: 44, bottom: 51, left: 44 };
 
 /** The PDF's HTML: paragraphs as paragraphs, a rule between pages. */
 export function pdfHtml(pages: string[], day: string): string {
@@ -59,7 +61,7 @@ export async function exportFile(kind: ExportKind, pages: string[]): Promise<voi
   let mimeType: string;
   let UTI: string;
   if (kind === 'pdf') {
-    const printed = await Print.printToFileAsync({ html: pdfHtml(pages, day) });
+    const printed = await Print.printToFileAsync({ html: pdfHtml(pages, day), margins: PDF_MARGINS });
     uri = nameForShare(printed.uri, `${name}.pdf`);
     mimeType = 'application/pdf';
     UTI = 'com.adobe.pdf';
