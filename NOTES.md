@@ -2,6 +2,11 @@
 
 Newest first. One entry per commit: date, version/build, what changed and why, and how it was checked.
 
+- 2026-12-27: 1.0.3 build 8 (same branch and pull request, NOT merged). Only app.json changes: version 1.0.2 to 1.0.3, build 7 to 8. The live version is 1.0.2 (7). This one carries the support address fix, the PDF margins and the trial wait limit below.
+  - This build is to be made on Brian's Mac, not in Expo's cloud: `eas build --platform ios --local` with Xcode 26.6, from a fresh clone of this branch, then `eas submit`. Pumping 1.0.4 (6) and Barometer 1.0.1 (4) were built that way on Dec 27.
+  - When this pull request is merged after a local build, the merge commit message must carry `[eas skip]`, or the EAS workflow builds number 8 a second time and the upload fails.
+  - Checked: npx tsc --noEmit clean; npm test passes.
+
 - 2026-12-27: three fixes for the next build (branch claude/support-address-and-pdf-margins, pull request, NOT merged; app.json unchanged at 1.0.2 build 7, so raise the build number before merging; merging starts a build). Why: on Dec 27 the app was run in the iOS simulator on Brian's Mac (a scratch copy built with Xcode 27).
   - Settings showed the wrong mail address as the support address. The only support address is bkdigitalleads@gmail.com. src/links.ts, one line. The website pages already had the right one. This is in the live app until the next build ships.
   - The exported PDF had no margins: text sat on the edge of the paper, where a printer would cut the first line, though the preview shows proper margins. The iPhone ignores margins set in the page's CSS, so they are now passed to the PDF maker itself (src/exporting.ts).
